@@ -19,4 +19,4 @@ COPY . .
 EXPOSE 8080
 
 # Команда запуску. Використовуємо змінну PORT або 8080 за замовчуванням
-CMD ["sh", "-c", "uvicorn src.main:app --host 0.0.0.0 --port ${PORT:-8080}"]
+CMD ["sh", "-c", "python -m uvicorn src.main:app --host 0.0.0.0 --port ${PORT:-8080}"]
